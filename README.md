@@ -1,3 +1,1 @@
-# Project 2048
-Solutation! And there is nothing :)
-Have a good day!
+Здесь представлены основные наработки игры, а также сырой билд из сырого кода и сырых ассетов.
