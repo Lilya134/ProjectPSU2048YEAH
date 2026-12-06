@@ -1,3 +1,16 @@
-# Project 2048
-Solutation! And there is nothing :)
-Have a good day!
+Интерфейс для игры
+------------------
+Плитки с рыбами и цифрами:
+2.png
+4.png
+8.png
+16.png
+32.png
+64.png
+128.png
+256.png
+512.png
+1024.png
+2048.png
+UI для игры:
+assets2.zip
